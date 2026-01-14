@@ -1,0 +1,19 @@
+username,role,total_events,risk_achieved,risk_possible,risk_percentage,risk_level
+ext_mike,contractor,698,2523,5584,45.18,SUSPICIOUS
+ext_jane,contractor,702,2152,5616,38.32,SUSPICIOUS
+fin_john,finance,1157,3769,13884,27.15,NORMAL
+fin_sara,finance,1143,3646,13716,26.58,NORMAL
+bob,employee,2594,3006,25940,11.59,NORMAL
+frank,employee,2538,2925,25380,11.52,NORMAL
+charlie,employee,2486,2790,24860,11.22,NORMAL
+emma,employee,2686,3000,26860,11.17,NORMAL
+david,employee,2564,2862,25640,11.16,NORMAL
+alice,employee,2528,2805,25280,11.1,NORMAL
+helen,employee,2604,2880,26040,11.06,NORMAL
+admin2,admin,597,726,8955,8.11,NORMAL
+admin1,admin,603,651,9045,7.2,NORMAL
+ci-bot,service,742,837,14840,5.64,NORMAL
+deploy,service,758,783,15160,5.16,NORMAL
+eve,unauthorized,601,10808,6010,100.0,HIGH RISK
+mallory,unauthorized,601,10863,6010,100.0,HIGH RISK
+trent_bot,unauthorized,15000,152400,150000,100.0,HIGH RISK
